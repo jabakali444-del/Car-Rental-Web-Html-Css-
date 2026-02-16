@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cars</title>
+  <link rel="icon" href="LOGOCARSTORE.svg" type="image/png">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="cars.css">
+
+  <style>
+    /* Navbar Styling */
+    .navbar-brand {
+      font-size: 1.5rem;
+    }
+
+    .navbar-nav .nav-link {
+      margin-left: 15px;
+      font-weight: 500;
+    }
+
+    .navbar-nav .nav-link:hover {
+      color: #db4646;
+    }
+
+    .navbar-toggler {
+      background-color: #ef1515;
+    }
+
+    .car-ad {
+      display: flex;
+      align-items: center;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      margin-bottom: 20px;
+    }
+
+    .car-image img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 10px 20px;
+      background: hsl(13, 83%, 49%);
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    .button:hover {
+      background: #4c90da;
+      color: #f1f0f0;
+      text-decoration: none;
+      border-radius: 5px;
+      transform: scale(1.1);
+      transition: transform 0.3s ease-in-out;
+      background: #7838b8;
+    }
+
+    .footer {
+      background-color: #c12323;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    .footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+
+    .footer p {
+      margin: 0;
+    }
+
+    body {
+      padding-bottom: 60px;
+      /* Adjust this value to create space between the body and the footer */
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-white shadow-sm fixed-top">
+    <div class="container d-flex align-items-center">
+      <img src="LOGOCARSTORE.svg" alt="Logo" style="width: 40px; height: 40px; margin-right: 10px;">
+      <a class="navbar-brand fw-bold" href="#"><span class="text-danger">Car</span><span
+          class="text-black">Store</span></a>
+      <button class="navbar-toggler border-0 ms-auto" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link text-dark" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="cars.html">Cars</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="f&q.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="feedback.html">Survey</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="contactus.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="signup.html">Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <div style="margin-top: 80px;"></div>
+
+  <body class="bg-light">
+    <div class="container py-4">
+      <!-- Car 1 -->
+      <div class="row car-ad">
+        <div class="col-md-4">
+          <img src="car1.png" alt="Luxury SUV" class="img-fluid">
+        </div>
+        <div class="col-md-8">
+          <h5>small car</h5>
+          <p><b>Kia Picanto or similar</b></p>
+          <p>minimum age :23</p>
+          <p>Starting at $10,000</p>
+          <a href="buy.html" class="button">Buy Now</a>
+        </div>
+      </div>
+
+      <!-- Car 2 -->
+      <div class="row car-ad">
+        <div class="col-md-4">
+          <img src="car2.png" alt="Sport Sedan" class="img-fluid">
+        </div>
+        <div class="col-md-8">
+          <h5>Mid-size</h5>
+          <p><b>Example of this range - Kia Cerato, Seat Ibiza, Honda City, Toyota Yaris</b></p>
+          <p>Starting at $15,000</p>
+          <a href="buy.html" class="button">Buy Now</a>
+        </div>
+      </div>
+
+      <!-- Car 3 -->
+      <div class="row car-ad">
+        <div class="col-md-4">
+          <img src="car3.png" alt="Electric Car" class="img-fluid">
+        </div>
+        <div class="col-md-8">
+          <h5>Mid-size</h5>
+          <p><b>Example of this range - Kia Optima, Honda Accord</b></p>
+          <p>Starting at $15,000</p>
+          <a href="buy.html" class="button">Buy Now</a>
+        </div>
+      </div>
+
+
+    </div>
+
+    <body class="bg-light">
+      <div class="container py-4">
+        <!-- Car 4 -->
+        <div class="row car-ad">
+          <div class="col-md-4">
+            <img src="car4.png" alt="Luxury SUV" class="img-fluid">
+          </div>
+          <div class="col-md-8">
+            <h5>Mid-size</h5>
+            <p><b>Example of this range - Toyota Corolla or similar</b></p>
+            <p>Starting at $12,500</p>
+            <a href="buy.html" class="button">Buy Now</a>
+          </div>
+        </div>
+
+        <!-- Car 5 -->
+        <div class="row car-ad">
+          <div class="col-md-4">
+            <img src="car5.png" alt="Sport Sedan" class="img-fluid">
+          </div>
+          <div class="col-md-8">
+            <h5>Premium</h5>
+            <p><b>Example of this range - Mercedes E200, Audi A8</b></p>
+            <p>Starting at $18,000</p>
+            <a href="buy.html" class="button">Buy Now</a>
+          </div>
+        </div>
+
+        <!-- Car 6 -->
+        <div class="row car-ad">
+          <div class="col-md-4">
+            <img src="car6.png" alt="Electric Car" class="img-fluid">
+          </div>
+          <div class="col-md-8">
+            <h5>Premium</h5>
+            <p><b>Example of this range - Mercedes E200, BMW 420</b></p>
+            <p>Starting at $25,000</p>
+            <a href="buy.html" class="button">Buy Now</a>
+          </div>
+        </div>
+
+
+      </div>
+
+      <body class="bg-light">
+        <div class="container py-4">
+          <!-- Car 7 -->
+          <div class="row car-ad">
+            <div class="col-md-4">
+              <img src="car7.png" alt="Luxury SUV" class="img-fluid">
+            </div>
+            <div class="col-md-8">
+              <h5>Mid-Size</h5>
+              <p><b>Example of this range - Mini Cooper Cabriolet or similar</b></p>
+              <p>Starting at $22,500</p>
+              <a href="buy.html" class="button">Buy Now</a>
+            </div>
+          </div>
+
+          <!-- Car 2 -->
+          <div class="row car-ad">
+            <div class="col-md-4">
+              <img src="car8.png" alt="Sport Sedan" class="img-fluid">
+            </div>
+            <div class="col-md-8">
+              <h5>Medium SUV</h5>
+              <p><b>Example of this range - Kia Sportage, Honda CRV </b></p>
+              <p>Starting at $19,000</p>
+              <a href="buy.html" class="button">Buy Now</a>
+            </div>
+          </div>
+
+          <!-- Car 3 -->
+          <div class="row car-ad">
+            <div class="col-md-4">
+              <img src="car9.png" alt="Electric Car" class="img-fluid">
+            </div>
+            <div class="col-md-8">
+              <h5>Large SUV</h5>
+              <p><b>Example of this range - Wrangler or Similar </b></p>
+              <p>Starting at $20,000</p>
+              <a href="buy.html" class="button">Buy Now</a>
+            </div>
+          </div>
+
+
+        </div>
+
+        <body class="bg-light">
+          <div class="container py-4">
+            <!-- Car 1 -->
+            <div class="row car-ad">
+              <div class="col-md-4">
+                <img src="car10.png" alt="Luxury SUV" class="img-fluid">
+              </div>
+              <div class="col-md-8">
+                <h5>People Carrier</h5>
+                <p><b>Mercedes Vito</b></p>
+                <p>Starting at $16,000</p>
+                <a href="buy.html" class="button">Buy Now</a>
+              </div>
+            </div>
+
+            <!-- Car 2 -->
+            <div class="row car-ad">
+              <div class="col-md-4">
+                <img src="car11.png" alt="Sport Sedan" class="img-fluid">
+              </div>
+              <div class="col-md-8">
+                <h5>Full Size SUV</h5>
+                <p><b>Example of this range - Toyota Prado, Toyota Fortuner</b></p>
+                <p>Starting at $47,000</p>
+                <a href="buy.html" class="button">Buy Now</a>
+              </div>
+            </div>
+
+            <!-- Car 12 -->
+            <div class="row car-ad">
+              <div class="col-md-4">
+                <img src="car12.png" alt="Electric Car" class="img-fluid">
+              </div>
+              <div class="col-md-8">
+                <h5>Hybrid SUV</h5>
+                <p><b>Example of this range - Toyota RAV4 or similar</b></p>
+                <p>Starting at $26,000</p>
+                <a href="buy.html" class="button">Buy Now</a>
+              </div>
+            </div>
+
+
+          </div>
+
+          <body class="bg-light">
+            <div class="container py-4">
+              <!-- Car 13 -->
+              <div class="row car-ad">
+                <div class="col-md-4">
+                  <img src="car13.png" alt="Luxury SUV" class="img-fluid">
+                </div>
+                <div class="col-md-8">
+                  <h5>Hybrid SUV</h5>
+                  <p><b>Example of this range - Toyota Highlander or similar</b></p>
+                  <p>Starting at $35,000</p>
+                  <a href="buy.html" class="button">Buy Now</a>
+                </div>
+              </div>
+
+              <!-- Car 14 -->
+              <div class="row car-ad">
+                <div class="col-md-4">
+                  <img src="car14.png" alt="Electric Car" class="img-fluid">
+                </div>
+                <div class="col-md-8">
+                  <h5>Luxury SUV</h5>
+                  <p><b>Range Rover Vogue HSE, Porsche Maccan</b></p>
+                  <p>Starting at $56,000</p>
+                  <a href="buy.html" class="button">Buy Now</a>
+                </div>
+              </div>
+
+              <!-- Car 3 -->
+              <div class="row car-ad">
+                <div class="col-md-4">
+                  <img src="car15.png" alt="Electric Car" class="img-fluid">
+                </div>
+                <div class="col-md-8">
+                  <h5>Luxury Hybrid</h5>
+                  <p><b>Example of this range - BMW 750 or similar</b></p>
+                  <p>Starting at $75,000</p>
+                  <a href="buy.html" class="button">Buy Now</a>
+                </div>
+              </div>
+              <div class="row car-ad">
+                <div class="col-md-4">
+                  <img src="car16.png" alt="Electric Car" class="img-fluid">
+                </div>
+                <div class="col-md-8">
+                  <h5>Full Size Luxury SUV</h5>
+                  <p><b>Toyota Land Cruiser or similar</b></p>
+                  <p>Starting at $70,000</p>
+                  <a href="buy.html" class="button">Buy Now</a>
+                </div>
+              </div>
+
+              <div class="row car-ad">
+                <div class="col-md-4">
+                  <img src="car17.png" alt="Electric Car" class="img-fluid">
+                </div>
+                <div class="col-md-8">
+                  <h5>Luxury SUV</h5>
+                  <p><b>Cadillac Escalade or Similar</b></p>
+                  <p>Starting at $86,000</p>
+                  <a href="buy.html" class="button">Buy Now</a>
+                </div>
+              </div>
+
+              <div class="row car-ad">
+                <div class="col-md-4">
+                  <img src="car18.png" alt="Electric Car" class="img-fluid">
+                </div>
+                <div class="col-md-8">
+                  <h5>Luxury SUV</h5>
+                  <p><b>Range Rover Vogue HSE, Porsche Maccan</b></p>
+                  <p>Starting at $78,000</p>
+                  <a href="buy.html" class="button">Buy Now</a>
+                </div>
+              </div>
+
+              <div class="row car-ad">
+                <div class="col-md-4">
+                  <img src="car19.png" alt="Electric Car" class="img-fluid">
+                </div>
+                <div class="col-md-8">
+                  <h5>Luxury SUV</h5>
+                  <p><b>Range Rover Sport SE or similar</b></p>
+                  <p>Starting at $90,000</p>
+                  <a href="buy.html" class="button">Buy Now</a>
+                </div>
+              </div>
+
+            </div>
+            <div class="footer mt-5">
+              <p>&copy; 2025 CarStore. All rights reserved.</p>
+            </div>
+
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+          </body>

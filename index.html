@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarStore</title>
+  <link rel="icon" href="LOGOCARSTORE.svg" type="image/png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="home.css">
+  <style>
+    body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #faf5f5;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: radial-gradient(circle at center, #05070e 0%, #000 100%);
+  color: rgb(143, 10, 10);
+  padding: 0 20px;
+}
+
+/* Button Custom Styles */
+.btn-danger {
+  background-color: #b12e2e;
+  border-color: #ab0e0e;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+}
+
+.btn-outline-light {
+  border-color: rgb(231, 216, 216);
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+}
+
+/* Navbar Styling */
+.navbar-brand {
+  font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+  margin-left: 15px;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ef7c7c;
+}
+
+.navbar-toggler {
+  background-color: #e71414;
+}
+
+.span {
+  color: #6f2e2e;
+}
+/*navbar*/
+.icon-circle {
+  width: 70px;
+  height: 70px;
+  background-color: #e6f0ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  border-radius: 12px;
+  transition: all 0.3s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.testimonial {
+            background-color: #1a2b4c;
+            color: rgb(224, 221, 221);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 10px;
+        }
+        .testimonial .stars {
+            color: gold;
+        }
+        .testimonial .initials {
+            background-color: #689ed7;
+            color: white;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            margin-right: 10px;
+        }
+        .about-section {
+           
+            color: rgb(25, 19, 19);
+            padding: 40px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .stats {
+            display: flex;
+          
+            background-color: #083b6d;
+            padding: 20px;
+            border-radius: 10px;
+            color: white;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        .stats div {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .btn-learn {
+            margin-top: 20px;
+            background-color: rgb(167, 50, 11);
+            color: rgb(248, 244, 244);
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+          
+        }
+        .banner {
+            background-color: #0b2346;
+            color: white;
+            padding: 40px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .banner h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .banner p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        .button-container {
+            display: flex;
+            gap: 15px;
+        }
+        .banner .btn {
+            padding: 10px 20px;
+            font-size: 1rem;
+        }
+
+.btn-primary{
+  background-color: #f6f8f9;
+  border-color: #007bff;
+  color: #689ed7;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+}
+
+.footer {
+      background-color: #1f2225;
+      color: white;
+      padding: 40px 60px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-column {
+      flex: 1;
+      min-width: 250px;
+      margin-bottom: 20px;
+    }
+
+    .footer-column h3 {
+      font-size: 20px;
+      margin-bottom: 15px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-column ul li {
+      margin-bottom: 10px;
+      color: #bbb;
+    }
+
+    .footer-column ul li a {
+      color: #bbb;
+      text-decoration: none;
+    }
+
+    .footer-column ul li a:hover {
+      color: white;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .social-icons a img {
+      width: 20px;
+      height: 20px;
+      filter: brightness(0) invert(1);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      color: #555;
+      padding: 10px 0;
+      font-size: 14px;
+      border-top: 1px solid #444;
+      background-color: #1f2225;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-white shadow-sm fixed-top">
+  <div class="container d-flex align-items-center">
+    <img src="LOGOCARSTORE.svg" alt="Logo" style="width: 40px; height: 40px; margin-right: 10px;">
+    <a class="navbar-brand fw-bold" href="#"><span class="text-danger">Car</span><span class="text-black">Store</span></a>
+    <button class="navbar-toggler border-0 ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link text-dark" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="cars.html">Cars</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="f&q.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="feedback.html">Survey</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="contactus.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link text-dark" href="signup.html">Sign Up</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- Hero Section -->
+<section class="hero d-flex align-items-center justify-content-center text-center">
+  <div class="text-white">
+    <h1 class="display-4 fw-bold">Find Your Dream Car Today</h1>
+    <p class="lead mb-4">Premium selection of luxury and performance vehicles with exceptional service</p>
+    <a href="cars.html" class="btn btn-danger btn-lg me-3">Browse Inventory</a>
+    <a href="services.html" class="btn btn-outline-light btn-lg">Learn More</a>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<section class="py-5 bg-light text-center">
+  <div class="container">
+    <h2 class="fw-bold mb-3">Our Services</h2>
+    <p class="text-muted mb-5">We offer comprehensive automotive services to meet all your needs</p>
+
+    <div class="row g-4">
+      <!-- Service 1 -->
+      <div class="col-md-6 col-lg-6 col-xl-6">
+        <div class="card h-100 shadow-sm border-0 p-4">
+          <div class="icon-circle mb-3 mx-auto">
+            <i class="bi bi-car-front-fill fs-3 text-primary"></i>
+          </div>
+          
+          <h5 class="fw-bold">New & Pre-owned Sales</h5>
+          <p class="text-muted">Extensive inventory of luxury and performance vehicles with flexible financing options.</p>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="col-md-6 col-lg-6 col-xl-6">
+        <div class="card h-100 shadow-sm border-0 p-4">
+          <div class="icon-circle mb-3 mx-auto">
+            <i class="bi bi-tools"></i>
+          </div>
+          <h5 class="fw-bold">Service & Maintenance</h5>
+          <p class="text-muted">Factory-trained technicians providing expert maintenance and repair services.</p>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="col-md-6 col-lg-6 col-xl-6">
+        <div class="card h-100 shadow-sm border-0 p-4">
+          <div class="icon-circle mb-3 mx-auto">
+            <i class="bi bi-stars"></i>
+          </div>
+          <h5 class="fw-bold">Premium Detailing</h5>
+          <p class="text-muted">Professional detailing services to keep your vehicle looking showroom-new.</p>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="col-md-6 col-lg-6 col-xl-6">
+        <div class="card h-100 shadow-sm border-0 p-4">
+          <div class="icon-circle mb-3 mx-auto">
+            <i class="bi bi-cash-stack"></i>
+          </div>
+          <h5 class="fw-bold">Financing Options</h5>
+          <p class="text-muted">Competitive financing and leasing options tailored to your needs.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<div class="container text-center mt-5">
+  <h1>What Our Customers Say</h1>
+  <p>Don't just take our word for it - hear from our satisfied customers</p>
+  <div class="row">
+      <div class="col-md-4">
+          <div class="testimonial">
+              <div class="d-flex align-items-center mb-3">
+                  <div class="initials">JD</div>
+                  <div>
+                      <div class="stars">★★★★★</div>
+                      <strong>James Davis</strong><br>
+                      <small>Mercedes-Benz Owner</small>
+                  </div>
+              </div>
+              <p>"The team at CarStore made buying my new Mercedes a breeze. Their knowledge and customer service are unmatched. I couldn't be happier with my purchase!"</p>
+          </div>
+      </div>
+      <div class="col-md-4">
+          <div class="testimonial">
+              <div class="d-flex align-items-center mb-3">
+                  <div class="initials">SR</div>
+                  <div>
+                      <div class="stars">★★★★★</div>
+                      <strong>Sarah Reynolds</strong><br>
+                      <small>BMW Owner</small>
+                  </div>
+              </div>
+              <p>"I've been bringing my BMW to CarStore for service for years. Their technicians are experts and always take great care of my vehicle. Highly recommended!"</p>
+          </div>
+      </div>
+      <div class="col-md-4">
+          <div class="testimonial">
+              <div class="d-flex align-items-center mb-3">
+                  <div class="initials">MT</div>
+                  <div>
+                      <div class="stars">★★★★★</div>
+                      <strong>Michael Thompson</strong><br>
+                      <small>Audi Owner</small>
+                  </div>
+              </div>
+              <p>"The financing options at CarStore made it possible for me to drive my dream car. The staff was patient and found the perfect solution for my budget."</p>
+          </div>
+      </div>
+  </div>
+</div>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<div class="container mt-5">
+  <div class="about-section">
+      <h2>For over 25 years, CarStore has been the leading luxury car dealership in the region.</h2>
+      <p>Offering an unparalleled selection of high-end vehicles and exceptional customer service.</p>
+      <p>Our team of automotive experts is passionate about helping you find the perfect vehicle that matches your lifestyle and preferences. We pride ourselves on building long-term relationships with our customers.</p>
+      
+      <div class="stats">
+        <div>25+ Years of Experience</div>
+        <div>5000+ Happy Customers</div>
+        <div>15+ Luxury Brands</div>
+      </div>
+      <br><br>
+      <a href="services.html" class="btn-learn">Learn More</a>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<div class="container">
+  <div class="banner">
+      <h1>Ready to Find Your Dream Car?</h1>
+      <p>Visit our showroom today or schedule a test drive online. Our team is ready to assist you.</p>
+      <div class="button-container">
+            <a href="services.html" class="btn btn-primary">Browse Inventory</a>
+          <a href="contactus.html" class="btn btn-outline-light">Contact Us</a>
+      </div>
+  </div>
+</div>
+<br>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.2/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+   
+
+  <!-- Bootstrap and necessary plugins -->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <footer>
+    <div class="footer">
+      <div class="footer-column">
+        <h3>CarStore</h3>
+        <p style="color:#8f2e2e;">Your trusted partner in car deals.</p>
+        <div class="social-icons">
+          <a href="https://www.facebook.com" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/facebook-new.png" alt="Facebook"></a>
+          <a href="https://www.instagram.com" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="Instagram"></a>
+          <a href="https://www.twitter.com" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/twitter.png" alt="Twitter"></a>
+          <a href="https://www.youtube.com" target="_blank"><img src="https://img.icons8.com/ios-filled/50/ffffff/youtube-play.png" alt="YouTube"></a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="services.html">About Us</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Contact Info</h3>
+        <p style="color:#bbb;">123 Car Street, Motor City</p>
+        <p style="color:#bbb;">Email: CarStore@gmail.com</p>
+        <p style="color:#bbb;">Phone: +1 234 567 890</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 CarStore. All rights reserved.
+    </div>
+  </footer>
+
+
+</body>
+
+
+
+
+
+
+</html>

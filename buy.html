@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buy page</title>
+  <link rel="icon" href="LOGOCARSTORE.svg" type="image/png">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="buy.css">
+  <style>
+    /* Navbar Styling */
+   /* Navbar Styling */
+.navbar-brand {
+  font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+  margin-left: 15px;
+  font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #da6262;
+}
+
+.navbar-toggler {
+  background-color: #cf2929;
+}
+
+    body {
+      background: linear-gradient(to right, #d4f3f2, #eafaf5);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding: 40px;
+    }
+
+    .payment-container {
+      background-color: #ffffff;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      padding: 30px;
+    }
+
+    .payment-options {
+      flex: 2;
+      padding-right: 30px;
+    }
+
+    .payment-settings {
+      flex: 1;
+      background-color: #0f2d52;
+      color: white;
+      padding: 20px;
+      border-radius: 15px;
+    }
+
+    .form-check-input:checked {
+      background-color: #00c48c;
+      border-color: #00c48c;
+    }
+
+    .credit-option label,
+    .paypal-option label {
+      font-weight: bold;
+      color: #00c48c;
+    }
+
+    .btn-done {
+      background-color: #f9b233;
+      border: none;
+      width: 100%;
+      font-weight: bold;
+    }
+
+    .payment-icons img {
+      height: 25px;
+      margin-right: 10px;
+    }
+
+    .payment-settings h6 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .payment-settings .line {
+      border-top: 1px dashed #ccc;
+      margin: 10px 0;
+    }
+
+    .form-control {
+      margin-bottom: 10px;
+    }
+
+    body {
+      padding-top: 90px;
+      /* height of navbar */
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-white shadow-sm fixed-top">
+    <div class="container d-flex align-items-center">
+      <img src="LOGOCARSTORE.svg" alt="Logo" style="width: 40px; height: 40px; margin-right: 10px;">
+      <a class="navbar-brand fw-bold" href="#">
+        <span class="text-danger">Car</span><span class="text-black">Store</span>
+      </a>
+      <button class="navbar-toggler border-0 ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link text-dark" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="cars.html">Cars</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="f&q.html">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="feedback.html">Survey</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="contactus.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link text-dark" href="signup.html">Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+<!-- Bootstrap JS Bundle (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Add space below the navbar -->
+  <div style="margin-top: 90px;"></div>
+
+  <h2 class="text-center mb-4">Payment Method</h2>
+  <p class="text-center mb-5 text-muted">Choose a payment option and fill the requested information</p>
+
+  <div class="payment-container">
+    <div class="payment-options">
+      <div class="credit-option mb-4">
+        <div class="form-check mb-2">
+          <input class="form-check-input" type="radio" name="payment" checked />
+          <label class="form-check-label">Credit/Debit card</label>
+        </div>
+        <p class="text-muted">Secure transfer using your bank account</p>
+        <div class="payment-icons mb-3">
+          <img src="https://img.icons8.com/color/48/visa.png" />
+          <img src="https://img.icons8.com/color/48/mastercard-logo.png" />
+          <img src="https://img.icons8.com/color/48/amex.png" />
+        </div>
+
+        <div class="row">
+          <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Name" />
+          </div>
+          <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Full Name" />
+          </div>
+        </div>
+        <input type="text" class="form-control" placeholder="Card Number" />
+        <div class="row">
+          <div class="col-md-4">
+            <input type="text" class="form-control" placeholder="Expire Date" />
+          </div>
+          <div class="col-md-4">
+            <input type="text" class="form-control" placeholder="CVV" />
+          </div>
+        </div>
+        <input type="text" class="form-control" placeholder="Postal Code" />
+        <input type="email" class="form-control" placeholder="Email" />
+      </div>
+
+      <div class="paypal-option mt-4">
+        <div class="form-check mb-2">
+          <input class="form-check-input" type="radio" name="payment" />
+          <label class="form-check-label">Paypal</label>
+        </div>
+        <p class="text-muted">Secure online payment through the PayPal Portal</p>
+        <img src="https://img.icons8.com/color/48/paypal.png" />
+      </div>
+    </div>
+
+    <div class="payment-settings">
+      <h6>Basic plan</h6>
+      <p class="small">With limited access to the template catalog and basic editing</p>
+      <p class="mb-1">Transaction date: <strong>7/5/2025</strong></p>
+      <p class="mb-3">Hour: <strong>12:00 PM</strong></p>
+
+      <div class="line"></div>
+
+      <p>Subtotal: <strong>$0.00 USD</strong></p>
+      <p>Discount: <strong>$0.00 USD</strong></p>
+      <p>Total: <strong>$0.00 USD</strong></p>
+
+      <button class="btn btn-done mt-3">Done</button>
+    </div>
+  </div>
+
+</body>
+
+</html>
